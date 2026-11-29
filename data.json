@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T15:09:17Z",
-  "count": 999,
+  "updated": "2026-11-29T22:29:50Z",
+  "count": 995,
   "products": [
     {
       "title": "Prinzessin Mononoke 4K UHD + Blu-ray (Mediabook Limited Edition)",
@@ -7993,66 +7993,6 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
-      "title": "Die Strandflitzer & Die Ski-Flitzer Edition",
-      "url": "https://shop.plaionpictures.com/die-strandflitzer-die-ski-flitzer-edition-2-blu-rays",
-      "image": "https://shop.plaionpictures.com/media/40/93/85/1787816193/1210666.webp?ts=1787816193",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Evil Dead Burn",
-      "url": "https://shop.plaionpictures.com/evil-dead-burn-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/32/e7/4f/1783512829/1207917.webp?ts=1783512829",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Bitteres Fest",
-      "url": "https://shop.plaionpictures.com/bitteres-fest-dvd",
-      "image": "https://shop.plaionpictures.com/media/74/d2/08/1785328657/BitteresFest-DVD_HE_2D.webp?ts=1785328657",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Tiger & Dragon",
-      "url": "https://shop.plaionpictures.com/tiger-dragon-dvd",
-      "image": "https://shop.plaionpictures.com/media/2b/63/ec/1786972723/1211687.webp?ts=1786972723",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Monk - Die komplette Serie",
-      "url": "https://shop.plaionpictures.com/monk-die-komplette-serie-32-blu-rays",
-      "image": "https://shop.plaionpictures.com/media/d5/ca/79/1787295612/Monk-Box_2D-FSK.webp?ts=1787295612",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Flash Gordon",
-      "url": "https://shop.plaionpictures.com/flash-gordon-casaro-collection-mediabook-4k-uhd-2-blu-rays-shop",
-      "image": "https://shop.plaionpictures.com/media/bc/e7/42/1791197009/FleshGordon-Casaro__MB2D.webp?ts=1791197012",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
       "title": "Exit 8",
       "url": "https://shop.plaionpictures.com/exit-8-dvd",
       "image": "https://shop.plaionpictures.com/media/19/55/3d/1786608508/1210676.webp?ts=1786608508",
@@ -8523,6 +8463,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Monk - Die komplette Serie",
+      "url": "https://shop.plaionpictures.com/monk-die-komplette-serie-32-dvds",
+      "image": "https://shop.plaionpictures.com/media/94/57/cf/1795006636/1212728.webp?ts=1795006640",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Klara und die Sonne",
       "url": "https://shop.plaionpictures.com/klara-und-die-sonne-blu-ray",
       "image": "https://shop.plaionpictures.com/media/89/70/9b/1793223368/Klara%20und%20die%20Sonne_Blu-ray_2D.webp?ts=1793223372",
@@ -8831,6 +8781,16 @@
       "source_id": "plaion_vorbesteller",
       "source_label": "Plaion Pictures – Vorbesteller",
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Flash Gordon",
+      "url": "https://shop.plaionpictures.com/flash-gordon-casaro-collection-mediabook-4k-uhd-2-blu-rays-shop",
+      "image": "https://shop.plaionpictures.com/media/bc/e7/42/1791197009/FleshGordon-Casaro__MB2D.webp?ts=1791197012",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_exclusives",
+      "source_label": "Plaion Pictures – Exclusives",
+      "source_url": "https://shop.plaionpictures.com/exclusives/"
     },
     {
       "title": "Der Astronaut",
