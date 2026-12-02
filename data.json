@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T06:27:56Z",
-  "count": 948,
+  "updated": "2026-12-02T04:00:23Z",
+  "count": 949,
   "products": [
     {
       "title": "Prinzessin Mononoke 4K UHD + Blu-ray (Mediabook Limited Edition)",
@@ -2118,6 +2118,16 @@
       "image": "",
       "price": "17,99 €",
       "release_date": "01.04.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "K2 - Das letzte Abenteuer - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
+      "url": "https://shop.capelight.de/K2-Das-letzte-Abenteuer-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6426375",
+      "image": "",
+      "price": "",
+      "release_date": "08.04.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
       "source_url": "https://shop.capelight.de/VORSCHAU/"
