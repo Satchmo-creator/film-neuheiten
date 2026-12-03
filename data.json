@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T04:00:23Z",
-  "count": 949,
+  "updated": "2026-12-03T03:40:15Z",
+  "count": 951,
   "products": [
     {
       "title": "Prinzessin Mononoke 4K UHD + Blu-ray (Mediabook Limited Edition)",
@@ -2076,7 +2076,7 @@
       "title": "Wildwood - Limitiertes 3-Disc-SteelBook (4K Ultra HD + Blu-ray)",
       "url": "https://shop.capelight.de/Wildwood-Limitiertes-3-Disc-SteelBook-4K-Ultra-HD-Blu-ray/6426401",
       "image": "",
-      "price": "",
+      "price": "37,99 €",
       "release_date": "04.03.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -2096,7 +2096,7 @@
       "title": "Wildwood - ICONART™ mit limitiertem 3-Disc-SteelBook® (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
       "url": "https://shop.capelight.de/Wildwood-ICONART-mit-limitiertem-3-Disc-SteelBook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426422",
       "image": "",
-      "price": "",
+      "price": "99,99 €",
       "release_date": "18.03.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -2696,7 +2696,7 @@
       "title": "Sympathy for Mr. Vengeance (4K Ultra HD) (UHD Blu-ray)",
       "url": "https://shop.capelight.de/Sympathy-for-Mr.-Vengeance-4K-Ultra-HD-UHD-Blu-ray/6421374",
       "image": "",
-      "price": "24,99 €",
+      "price": "",
       "release_date": "10.09.2026",
       "source_id": "capelight_neuheiten",
       "source_label": "Capelight – Neuheiten",
@@ -2948,6 +2948,16 @@
       "image": "https://cdn.shopify.com/s/files/1/0903/7139/1813/files/GrossangriffDerZombies_cover-A.jpg?v=1795525525",
       "price": "45,99 €",
       "release_date": "15.12.2026",
+      "source_id": "eykmedia_vorbestellen",
+      "source_label": "EYK Media – Vorbestellen",
+      "source_url": "https://eykmedia.de/collections/vorbestellen"
+    },
+    {
+      "title": "CREEPSHOW 2 - FULLSET - 6 MEDIABOOKS - 4K-UHD/BD",
+      "url": "https://eykmedia.de/products/creepshow-2-mediabook-cover-b-4k-uhd-bd-kopie-1",
+      "image": "https://cdn.shopify.com/s/files/1/0903/7139/1813/files/Creepshow2_Shop_headergrafik.jpg?v=1793909061",
+      "price": "249,99 €",
+      "release_date": "31.12.2026",
       "source_id": "eykmedia_vorbestellen",
       "source_label": "EYK Media – Vorbestellen",
       "source_url": "https://eykmedia.de/collections/vorbestellen"
@@ -8093,6 +8103,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Die Teufel: The Director’s Cut (Ken Russell) (Collector’s Edition 4K-UHD+2 Blu-rays)(Shop)",
+      "url": "https://shop.plaionpictures.com/die-teufel-the-director-s-cut-ken-russell-collector-s-edition-4k-uhd-2-blu-rays-shop",
+      "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Der Regenbogenfisch",
       "url": "https://shop.plaionpictures.com/der-regenbogenfisch-dvd",
       "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
@@ -8105,7 +8125,7 @@
     {
       "title": "Clayface",
       "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/13/8e/cf/1795007543/Der-Regenbogenfisch-BD_2D.webp?ts=1795007546",
+      "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -8115,7 +8135,7 @@
     {
       "title": "Verity - Dunkle Geheimnisse",
       "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/13/8e/cf/1795007543/Der-Regenbogenfisch-BD_2D.webp?ts=1795007546",
+      "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
