@@ -1,12 +1,132 @@
 {
-  "updated": "2026-12-03T03:40:15Z",
-  "count": 951,
+  "updated": "2026-12-04T04:59:34Z",
+  "count": 961,
   "products": [
+    {
+      "title": "Neon Genesis Evangelion Komplettbox Blu-ray (Special Edition)",
+      "url": "https://shop.leoninestudios.com/products/neon-genesis-evangelion-komplettbox-blu-ray-special-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122915481901jpg-251660.jpg?v=1796283060",
+      "price": "119,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
     {
       "title": "Prinzessin Mononoke 4K UHD + Blu-ray (Mediabook Limited Edition)",
       "url": "https://shop.leoninestudios.com/products/prinzessin-mononoke-4k-uhd-blu-ray-mediabook-limited-edition",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357572027901jpg-251201.jpg?v=1795694206",
       "price": "39,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Asterix und das Königreich Nubien 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/asterix-und-das-k-nigreich-nubien-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122949419901jpg-253808.jpg?v=1796297658",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Asterix und das Königreich Nubien Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/asterix-und-das-k-nigreich-nubien-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122949411301jpg-254012.jpg?v=1796297667",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Asterix und das Königreich Nubien",
+      "url": "https://shop.leoninestudios.com/products/asterix-und-das-k-nigreich-nubien",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122949410601jpg-254216.jpg?v=1796301936",
+      "price": "14,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Whalefall 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/whalefall-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122975999101jpg-253604.jpg?v=1796292272",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Whalefall Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/whalefall-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122975991501jpg-253502.jpg?v=1796292985",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Primate 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/primate-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122968809301jpg-253011.jpg?v=1796288577",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Star Trek - Strange New Worlds - Staffel 4",
+      "url": "https://shop.leoninestudios.com/products/star-trek-strange-new-worlds-staffel-4",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854252_01.jpg?v=1796288681",
+      "price": "24,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Star Trek - Strange New Worlds - Staffel 4 Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/star-trek-strange-new-worlds-staffel-4-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854269_01.jpg?v=1796288573",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Star Trek - Strange New Worlds - Staffel 4 4K UHD + Blu-ray Lim. Steelbook",
+      "url": "https://shop.leoninestudios.com/products/star-trek-strange-new-worlds-staffel-4-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854276_01.jpg?v=1796288788",
+      "price": "49,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "No Country for Old Men 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/no-country-for-old-men-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573559401jpg-252680.jpg?v=1796285948",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "The Faculty 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/the-faculty-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229880299_01.jpg?v=1796290138",
+      "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
       "source_label": "Leonine – Vorbestellungen",
@@ -726,6 +846,16 @@
       "title": "The Agency - Staffel 1",
       "url": "https://shop.leoninestudios.com/products/the-agency-staffel-1",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976286101jpg-231379.jpg?v=1791199126",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Tropic Thunder 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/tropic-thunder-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573539601jpg-253196.jpg?v=1796291538",
       "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
@@ -2083,6 +2213,16 @@
       "source_url": "https://shop.capelight.de/VORSCHAU/"
     },
     {
+      "title": "The Furious - Limitiertes 2-Disc-Mediabook (4K Ultra HD + Blu-ray) – Cover C",
+      "url": "https://shop.capelight.de/The-Furious-Limitiertes-2-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Cover-C/6426311",
+      "image": "",
+      "price": "",
+      "release_date": "04.03.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
       "title": "capelight-Shop exklusiv: „Wildwood“ – Jutebeutel (Merchandise)",
       "url": "https://shop.capelight.de/capelight-Shop-exklusiv-Wildwood-Jutebeutel-Merchandise/6426438",
       "image": "",
@@ -2126,7 +2266,7 @@
       "title": "K2 - Das letzte Abenteuer - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
       "url": "https://shop.capelight.de/K2-Das-letzte-Abenteuer-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6426375",
       "image": "",
-      "price": "",
+      "price": "39,99 €",
       "release_date": "08.04.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -7503,6 +7643,86 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "Insidious: Out of the Further",
+      "url": "https://shop.plaionpictures.com/insidious-out-of-the-further-dvd",
+      "image": "https://shop.plaionpictures.com/media/17/9c/d4/1794820834/DVD_Insidious%20Out%20of%20the%20Further_2D_%281%29.webp?ts=1794820847",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Noble House - Die komplette Serie",
+      "url": "https://shop.plaionpictures.com/noble-house-die-komplette-serie-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/a0/80/5e/1793269768/NobleHouse_BD_ORing_2D.webp?ts=1793269783",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Hard-Boiled",
+      "url": "https://shop.plaionpictures.com/hard-boiled-steelbook-4k-uhd-2-blu-rays",
+      "image": "https://shop.plaionpictures.com/media/b8/18/ef/1787296192/HardBoiled__SB__2D-JCard.webp?ts=1787296192",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Gaslight Me",
+      "url": "https://shop.plaionpictures.com/gaslight-me-dvd",
+      "image": "https://shop.plaionpictures.com/media/11/25/22/1789561681/1211609.webp?ts=1789561681",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Iron Warrior",
+      "url": "https://shop.plaionpictures.com/iron-warrior-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/fd/ce/b3/1789561689/1212763.webp?ts=1789561689",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Mystery Date - Eine geheimnisvolle Verabredung",
+      "url": "https://shop.plaionpictures.com/mystery-date-eine-geheimnisvolle-verabredung-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/f8/c7/d2/1789561716/1212761.webp?ts=1789561716",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Operation Black Jungle",
+      "url": "https://shop.plaionpictures.com/operation-black-jungle-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/af/a5/1d/1789561734/1211598.webp?ts=1789561734",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Ice Cream Man",
+      "url": "https://shop.plaionpictures.com/ice-cream-man-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/72/23/1b/1792055707/1214934.webp?ts=1792055733",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Chéri, ich komme! - Die Erfindung der Lust",
       "url": "https://shop.plaionpictures.com/cheri-ich-komme-die-erfindung-der-lust-blu-ray-dvd",
       "image": "https://shop.plaionpictures.com/media/12/c0/a0/1784806338/CHIK_FSB_frontal.webp?ts=1784806338",
@@ -7536,6 +7756,26 @@
       "title": "Der Herr der Ringe: Die Ringe der Macht - Staffel 1",
       "url": "https://shop.plaionpictures.com/der-herr-der-ringe-die-ringe-der-macht-staffel-1-4-blu-rays",
       "image": "https://shop.plaionpictures.com/media/dd/85/c7/1789643140/1212791.webp?ts=1789643140",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "PLAION PICTURES",
+      "url": "https://shop.plaionpictures.com/film-neuheiten/",
+      "image": "https://shop.plaionpictures.com/media/cd/4a/14/1789642732/1212790.webp?ts=1789642732",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Warner Bros",
+      "url": "https://shop.plaionpictures.com/warner-bros/",
+      "image": "https://shop.plaionpictures.com/media/cd/4a/14/1789642732/1212790.webp?ts=1789642732",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -7616,26 +7856,6 @@
       "title": "Yeti",
       "url": "https://shop.plaionpictures.com/yeti-mediabook-blu-ray-dvd",
       "image": "https://shop.plaionpictures.com/media/31/50/54/1792575918/Yeti-MB-Sticker.webp?ts=1792575936",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "PLAION PICTURES",
-      "url": "https://shop.plaionpictures.com/film-neuheiten/",
-      "image": "https://shop.plaionpictures.com/media/5b/30/14/1792575830/Yeti-DVD-2D-FSK.webp?ts=1792575843",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Warner Bros",
-      "url": "https://shop.plaionpictures.com/warner-bros/",
-      "image": "https://shop.plaionpictures.com/media/5b/30/14/1792575830/Yeti-DVD-2D-FSK.webp?ts=1792575843",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -7923,16 +8143,6 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
-      "title": "Ice Cream Man",
-      "url": "https://shop.plaionpictures.com/ice-cream-man-dvd",
-      "image": "https://shop.plaionpictures.com/media/34/a3/61/1785999863/PP_IceCreamMan-DVD_2D.webp?ts=1785999863",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
       "title": "Shrek - 25th Anniversary Edition",
       "url": "https://shop.plaionpictures.com/shrek-25th-anniversary-edition-steelbook-4k-uhd-2-blu-rays",
       "image": "https://shop.plaionpictures.com/media/47/51/49/1787294721/Shrek_Steelbook_Cover.webp?ts=1787294721",
@@ -8073,6 +8283,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Violent Night - Eine tödliche Bescherung",
+      "url": "https://shop.plaionpictures.com/violent-night-eine-toedliche-bescherung-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/92/be/39/1796218497/A1_ViolentNight2_2D_UHD_Litho_ProductShot_SG.webp?ts=1796218500",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "How to Rob a Bank",
       "url": "https://shop.plaionpictures.com/how-to-rob-a-bank-dvd",
       "image": "https://shop.plaionpictures.com/media/9e/84/bf/1794409030/PP_HTRAB-DVD_2D.webp?ts=1794409046",
@@ -8103,6 +8323,26 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Clayface",
+      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Verity - Dunkle Geheimnisse",
+      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Die Teufel: The Director’s Cut (Ken Russell) (Collector’s Edition 4K-UHD+2 Blu-rays)(Shop)",
       "url": "https://shop.plaionpictures.com/die-teufel-the-director-s-cut-ken-russell-collector-s-edition-4k-uhd-2-blu-rays-shop",
       "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
@@ -8115,26 +8355,6 @@
     {
       "title": "Der Regenbogenfisch",
       "url": "https://shop.plaionpictures.com/der-regenbogenfisch-dvd",
-      "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Clayface",
-      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Verity - Dunkle Geheimnisse",
-      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
       "image": "https://shop.plaionpictures.com/media/e6/37/e3/1795007626/Der-Regenbogenfisch-DVD_2D.webp?ts=1795007629",
       "price": "",
       "release_date": "",
@@ -8294,8 +8514,8 @@
     },
     {
       "title": "Other Mommy",
-      "url": "https://shop.plaionpictures.com/other-mommy-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/51/36/g0/1795012718/OtherMommy_BD_2D_%281%29.webp?ts=1795012721",
+      "url": "https://shop.plaionpictures.com/other-mommy-dvd",
+      "image": "https://shop.plaionpictures.com/media/c4/36/22/1795012613/OtherMommy_DVD_2D_%281%29.webp?ts=1795012622",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -8773,76 +8993,6 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "Insidious: Out of the Further",
-      "url": "https://shop.plaionpictures.com/insidious-out-of-the-further-dvd",
-      "image": "https://shop.plaionpictures.com/media/17/9c/d4/1794820834/DVD_Insidious%20Out%20of%20the%20Further_2D_%281%29.webp?ts=1794820847",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Noble House - Die komplette Serie",
-      "url": "https://shop.plaionpictures.com/noble-house-die-komplette-serie-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/a0/80/5e/1793269768/NobleHouse_BD_ORing_2D.webp?ts=1793269783",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Hard-Boiled",
-      "url": "https://shop.plaionpictures.com/hard-boiled-steelbook-4k-uhd-2-blu-rays",
-      "image": "https://shop.plaionpictures.com/media/b8/18/ef/1787296192/HardBoiled__SB__2D-JCard.webp?ts=1787296192",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Gaslight Me",
-      "url": "https://shop.plaionpictures.com/gaslight-me-dvd",
-      "image": "https://shop.plaionpictures.com/media/11/25/22/1789561681/1211609.webp?ts=1789561681",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Iron Warrior",
-      "url": "https://shop.plaionpictures.com/iron-warrior-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/fd/ce/b3/1789561689/1212763.webp?ts=1789561689",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Mystery Date - Eine geheimnisvolle Verabredung",
-      "url": "https://shop.plaionpictures.com/mystery-date-eine-geheimnisvolle-verabredung-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/f8/c7/d2/1789561716/1212761.webp?ts=1789561716",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Operation Black Jungle",
-      "url": "https://shop.plaionpictures.com/operation-black-jungle-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/af/a5/1d/1789561734/1211598.webp?ts=1789561734",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
       "title": "Flash Gordon",
       "url": "https://shop.plaionpictures.com/flash-gordon-casaro-collection-mediabook-4k-uhd-2-blu-rays-shop",
       "image": "https://shop.plaionpictures.com/media/bc/e7/42/1791197009/FleshGordon-Casaro__MB2D.webp?ts=1791197012",
@@ -9043,36 +9193,6 @@
       "source_url": "https://shop.plaionpictures.com/exclusives/"
     },
     {
-      "title": "Mickey 17",
-      "url": "https://shop.plaionpictures.com/mickey-17-2025-limitiertes-steelbook-c-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/4e/65/93/1772027407/1194427_%281%29.webp?ts=1772027407",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_exclusives",
-      "source_label": "Plaion Pictures – Exclusives",
-      "source_url": "https://shop.plaionpictures.com/exclusives/"
-    },
-    {
-      "title": "Ein Minecraft Film",
-      "url": "https://shop.plaionpictures.com/ein-minecraft-film-2025-limitiertes-steelbook-b-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/bf/7d/21/1772027616/1194426.webp?ts=1772027616",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_exclusives",
-      "source_label": "Plaion Pictures – Exclusives",
-      "source_url": "https://shop.plaionpictures.com/exclusives/"
-    },
-    {
-      "title": "The Last of Us: Die komplette 1. Staffel",
-      "url": "https://shop.plaionpictures.com/the-last-of-us-die-komplette-1.-staffel-limitiertes-steelbook-4k-uhd",
-      "image": "https://shop.plaionpictures.com/media/65/2e/21/1772029288/1194425_%281%29.webp?ts=1772029288",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_exclusives",
-      "source_label": "Plaion Pictures – Exclusives",
-      "source_url": "https://shop.plaionpictures.com/exclusives/"
-    },
-    {
       "title": "Der Herr der Ringe: Die zwei Türme",
       "url": "https://shop.plaionpictures.com/der-herr-der-ringe-die-zwei-tuerme-limitiertes-steelbook-4k-uhd-shop",
       "image": "https://shop.plaionpictures.com/media/55/5f/90/1772028322/1193421_%281%29.webp?ts=1772028322",
@@ -9096,16 +9216,6 @@
       "title": "Der Herr der Ringe: Die Gefährten",
       "url": "https://shop.plaionpictures.com/der-herr-der-ringe-die-gefaehrten-limitiertes-steelbook-4k-uhd-shop",
       "image": "https://shop.plaionpictures.com/media/73/d0/18/1772028770/1191903_%281%29.webp?ts=1772028770",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_exclusives",
-      "source_label": "Plaion Pictures – Exclusives",
-      "source_url": "https://shop.plaionpictures.com/exclusives/"
-    },
-    {
-      "title": "The Penguin: Die komplette 1. Staffel",
-      "url": "https://shop.plaionpictures.com/the-penguin-die-komplette-1.-staffel-limitiertes-steelbook-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/16/a0/c1/1772028961/1191899_%281%29.webp?ts=1772028961",
       "price": "",
       "release_date": "",
       "source_id": "plaion_exclusives",
@@ -9216,16 +9326,6 @@
       "title": "Waterworld - Die Langfassung",
       "url": "https://shop.plaionpictures.com/waterworld-die-langfassung-mediabook-4k-uhd-2-blu-rays-exkl.-shop",
       "image": "https://shop.plaionpictures.com/media/74/cf/db/1749644591/Waterworld-MB__2D.webp?ts=1749644591",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_exclusives",
-      "source_label": "Plaion Pictures – Exclusives",
-      "source_url": "https://shop.plaionpictures.com/exclusives/"
-    },
-    {
-      "title": "Infernal Affairs Trilogy",
-      "url": "https://shop.plaionpictures.com/infernal-affairs-trilogy-collector-s-edition-3-uhds-3-blu-rays-3-bonus-blu-rays-exkl.-shop",
-      "image": "https://shop.plaionpictures.com/media/cf/dd/43/1747920386/InfernalAffairs__Box-Front2D.webp?ts=1747920386",
       "price": "",
       "release_date": "",
       "source_id": "plaion_exclusives",
