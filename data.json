@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T02:59:34Z",
-  "count": 966,
+  "updated": "2026-12-06T11:42:39Z",
+  "count": 968,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2228,6 +2228,26 @@
       "image": "",
       "price": "17,99 €",
       "release_date": "07.01.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Alpha Dog - Limitiertes 2-Disc-Mediabook (4K Ultra HD + Blu-ray)",
+      "url": "https://shop.capelight.de/Alpha-Dog-Limitiertes-2-Disc-Mediabook-4K-Ultra-HD-Blu-ray/6425918",
+      "image": "",
+      "price": "",
+      "release_date": "04.02.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Alpha Dog (Blu-ray)",
+      "url": "https://shop.capelight.de/Alpha-Dog-Blu-ray/6425921",
+      "image": "",
+      "price": "17,99 €",
+      "release_date": "04.02.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
       "source_url": "https://shop.capelight.de/VORSCHAU/"
