@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:45:06Z",
+  "updated": "2026-12-07T11:01:43Z",
   "count": 958,
   "products": [
     {
@@ -8723,6 +8723,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Masters of the Universe",
+      "url": "https://shop.plaionpictures.com/masters-of-the-universe-collector-s-steelbook-edition-4k-uhd-blu-ray-shop",
+      "image": "https://shop.plaionpictures.com/media/d5/99/26/1793188608/Masters%20of%20the%20Universe_Collectors%20Edition%20Schuber_2D.webp?ts=1793188612",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Cloud - Mediabook",
       "url": "https://shop.plaionpictures.com/cloud-mediabook-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/bf/73/70/1793632385/PP_Cloud-MB_2D.webp?ts=1793632389",
@@ -8866,16 +8876,6 @@
       "title": "Nosferatu - Der Untote",
       "url": "https://shop.plaionpictures.com/nosferatu-der-untote-steelbook-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/5c/3c/38/1792063146/Nosferatu_2D.webp?ts=1792063149",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Masters of the Universe",
-      "url": "https://shop.plaionpictures.com/masters-of-the-universe-collector-s-steelbook-edition-4k-uhd-blu-ray-shop",
-      "image": "https://shop.plaionpictures.com/media/d5/99/26/1793188608/Masters%20of%20the%20Universe_Collectors%20Edition%20Schuber_2D.webp?ts=1793188612",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
