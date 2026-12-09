@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T23:55:53Z",
-  "count": 958,
+  "updated": "2026-12-09T09:58:41Z",
+  "count": 959,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2248,6 +2248,16 @@
       "image": "",
       "price": "17,99 €",
       "release_date": "04.02.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Die glorreichen Sieben - Limitiertes SteelBook® (4K Ultra HD + Blu-ray + Bonus-Blu-ray) – (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Die-glorreichen-Sieben-Limitiertes-SteelBook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426085",
+      "image": "",
+      "price": "",
+      "release_date": "25.02.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
       "source_url": "https://shop.capelight.de/VORSCHAU/"
@@ -8585,7 +8595,7 @@
     {
       "title": "Sinn und Sinnlichkeit",
       "url": "https://shop.plaionpictures.com/sinn-und-sinnlichkeit-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/6c/f1/e2/1795680282/Sinn--Sinnlichkeit-BD_2D.webp?ts=1795680285",
+      "image": "https://shop.plaionpictures.com/media/44/45/b8/1796802059/Sinn--Sinnlichkeit-BD_2D_%281%29.webp?ts=1796802061",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
