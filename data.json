@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T00:45:14Z",
-  "count": 940,
+  "updated": "2026-12-10T15:04:44Z",
+  "count": 941,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2256,7 +2256,7 @@
       "title": "Die glorreichen Sieben - Limitiertes SteelBook® (4K Ultra HD + Blu-ray + Bonus-Blu-ray) – (exklusiv im capelight-Shop)",
       "url": "https://shop.capelight.de/Die-glorreichen-Sieben-Limitiertes-SteelBook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426085",
       "image": "",
-      "price": "",
+      "price": "37,99 €",
       "release_date": "25.02.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -7963,6 +7963,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Der Kater mit Hut",
+      "url": "https://shop.plaionpictures.com/der-kater-mit-hut-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/90/bf/d3/1796825199/Der_Kater_mit_Hut_Blu-ray_DE_2D.webp?ts=1796825202",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Geister",
       "url": "https://shop.plaionpictures.com/geister-dvd",
       "image": "https://shop.plaionpictures.com/media/72/78/72/1794217483/Geister_DVD-Inlay2D.webp?ts=1794217492",
@@ -7973,19 +7983,9 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "Monster Mia",
-      "url": "https://shop.plaionpictures.com/monster-mia-dvd",
-      "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
       "title": "Clayface",
       "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
+      "image": "https://shop.plaionpictures.com/media/e4/62/eb/1794409097/PP_HTRAB-UHD_2D.webp?ts=1794409105",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7995,6 +7995,16 @@
     {
       "title": "Verity - Dunkle Geheimnisse",
       "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/e4/62/eb/1794409097/PP_HTRAB-UHD_2D.webp?ts=1794409105",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Monster Mia",
+      "url": "https://shop.plaionpictures.com/monster-mia-dvd",
       "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
       "price": "",
       "release_date": "",
@@ -8045,7 +8055,7 @@
     {
       "title": "Terror in Shelby Oaks",
       "url": "https://shop.plaionpictures.com/terror-in-shelby-oaks-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/a3/3d/4d/1796808241/Shelby%20Oaks.webp?ts=1796808244",
+      "image": "https://shop.plaionpictures.com/media/a1/01/c3/1796885842/PP_TerrorShelbyOaks-BD_2D.webp?ts=1796886696",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
