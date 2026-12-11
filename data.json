@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T15:04:44Z",
-  "count": 941,
+  "updated": "2026-12-11T07:56:37Z",
+  "count": 943,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2791,6 +2791,26 @@
       "source_id": "capelight_neuheiten",
       "source_label": "Capelight – Neuheiten",
       "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "BLACK CHRISTMAS MEDIABOOK WATTIERT COVER G",
+      "url": "https://eykmedia.de/products/black-christmas-mediabook-wattiert-cover-g",
+      "image": "https://cdn.shopify.com/s/files/1/0903/7139/1813/files/1000288331.jpg?v=1796845906",
+      "price": "39,99 €",
+      "release_date": "",
+      "source_id": "eykmedia_vorbestellen",
+      "source_label": "EYK Media – Vorbestellen",
+      "source_url": "https://eykmedia.de/collections/vorbestellen"
+    },
+    {
+      "title": "BLACK CHRISTMAS MEDIABOOK WATTIERT COVER F",
+      "url": "https://eykmedia.de/products/black-christmas-mediabook-wattiert-cover-fcover-f",
+      "image": "https://cdn.shopify.com/s/files/1/0903/7139/1813/files/1000288334.jpg?v=1796845409",
+      "price": "39,99 €",
+      "release_date": "",
+      "source_id": "eykmedia_vorbestellen",
+      "source_label": "EYK Media – Vorbestellen",
+      "source_url": "https://eykmedia.de/collections/vorbestellen"
     },
     {
       "title": "DIE GROSSE KEILEREI - FULLSET 3 MEDIABOOKS - BD/DVD",
@@ -7443,6 +7463,56 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "House of the Dragon: Die komplette 3. Staffel",
+      "url": "https://shop.plaionpictures.com/house-of-the-dragon-die-komplette-3.-staffel-4-dvds",
+      "image": "https://shop.plaionpictures.com/media/ec/2e/4a/1793101686/HOTD%20S3%20DVD%20Cover%202D.webp?ts=1793101691",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Finding Emily",
+      "url": "https://shop.plaionpictures.com/finding-emily-dvd",
+      "image": "https://shop.plaionpictures.com/media/08/f5/a7/1788952915/FindingEmily__DVD-2D.webp?ts=1788952915",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Abstieg zur Hölle",
+      "url": "https://shop.plaionpictures.com/abstieg-zur-hoelle-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/7a/fb/3c/1793951561/Abstieg-zur-Hlle-BD-FSK.webp?ts=1793951577",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Ein Mann sieht rot",
+      "url": "https://shop.plaionpictures.com/ein-mann-sieht-rot-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/04/f6/4e/1789563356/Death-Wish-_UHD-BluRay_Fullsleeve.webp?ts=1789563356",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Lebensansichten eines Huhns",
+      "url": "https://shop.plaionpictures.com/lebensansichten-eines-huhns-dvd",
+      "image": "https://shop.plaionpictures.com/media/36/7b/61/1789561708/1212128.webp?ts=1789561708",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Insidious: Out of the Further",
       "url": "https://shop.plaionpictures.com/insidious-out-of-the-further-dvd",
       "image": "https://shop.plaionpictures.com/media/17/9c/d4/1794820834/DVD_Insidious%20Out%20of%20the%20Further_2D_%281%29.webp?ts=1794820847",
@@ -7513,6 +7583,26 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "PLAION PICTURES",
+      "url": "https://shop.plaionpictures.com/film-neuheiten/",
+      "image": "https://shop.plaionpictures.com/media/74/3b/3f/1789561743/1211597.webp?ts=1789561743",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Warner Bros",
+      "url": "https://shop.plaionpictures.com/warner-bros/",
+      "image": "https://shop.plaionpictures.com/media/74/3b/3f/1789561743/1211597.webp?ts=1789561743",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Ice Cream Man",
       "url": "https://shop.plaionpictures.com/ice-cream-man-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/72/23/1b/1792055707/1214934.webp?ts=1792055733",
@@ -7556,26 +7646,6 @@
       "title": "Der Herr der Ringe: Die Ringe der Macht - Staffel 1",
       "url": "https://shop.plaionpictures.com/der-herr-der-ringe-die-ringe-der-macht-staffel-1-4-blu-rays",
       "image": "https://shop.plaionpictures.com/media/dd/85/c7/1789643140/1212791.webp?ts=1789643140",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "PLAION PICTURES",
-      "url": "https://shop.plaionpictures.com/film-neuheiten/",
-      "image": "https://shop.plaionpictures.com/media/cd/4a/14/1789642732/1212790.webp?ts=1789642732",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Warner Bros",
-      "url": "https://shop.plaionpictures.com/warner-bros/",
-      "image": "https://shop.plaionpictures.com/media/cd/4a/14/1789642732/1212790.webp?ts=1789642732",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -8726,56 +8796,6 @@
       "title": "Nosferatu - Der Untote",
       "url": "https://shop.plaionpictures.com/nosferatu-der-untote-steelbook-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/5c/3c/38/1792063146/Nosferatu_2D.webp?ts=1792063149",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "House of the Dragon: Die komplette 3. Staffel",
-      "url": "https://shop.plaionpictures.com/house-of-the-dragon-die-komplette-3.-staffel-4-dvds",
-      "image": "https://shop.plaionpictures.com/media/ec/2e/4a/1793101686/HOTD%20S3%20DVD%20Cover%202D.webp?ts=1793101691",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Finding Emily",
-      "url": "https://shop.plaionpictures.com/finding-emily-dvd",
-      "image": "https://shop.plaionpictures.com/media/08/f5/a7/1788952915/FindingEmily__DVD-2D.webp?ts=1788952915",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Abstieg zur Hölle",
-      "url": "https://shop.plaionpictures.com/abstieg-zur-hoelle-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/7a/fb/3c/1793951561/Abstieg-zur-Hlle-BD-FSK.webp?ts=1793951577",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Ein Mann sieht rot",
-      "url": "https://shop.plaionpictures.com/ein-mann-sieht-rot-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/04/f6/4e/1789563356/Death-Wish-_UHD-BluRay_Fullsleeve.webp?ts=1789563356",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Lebensansichten eines Huhns",
-      "url": "https://shop.plaionpictures.com/lebensansichten-eines-huhns-dvd",
-      "image": "https://shop.plaionpictures.com/media/36/7b/61/1789561708/1212128.webp?ts=1789561708",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
