@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T22:38:11Z",
-  "count": 919,
+  "updated": "2026-12-14T10:30:25Z",
+  "count": 920,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2048,6 +2048,16 @@
       "image": "",
       "price": "17,99 €",
       "release_date": "04.02.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "9½ Wochen - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
+      "url": "https://shop.capelight.de/9-Wochen-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6425913",
+      "image": "",
+      "price": "",
+      "release_date": "18.02.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
       "source_url": "https://shop.capelight.de/VORSCHAU/"
