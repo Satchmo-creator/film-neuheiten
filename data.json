@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:30:25Z",
+  "updated": "2026-12-15T08:19:18Z",
   "count": 920,
   "products": [
     {
@@ -836,6 +836,16 @@
       "title": "The Agency - Staffel 1",
       "url": "https://shop.leoninestudios.com/products/the-agency-staffel-1",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976286101jpg-231379.jpg?v=1791199126",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Mutiny 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122950619901jpg-233885.jpg?v=1791544458",
       "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
@@ -1817,16 +1827,6 @@
       "url": "https://shop.leoninestudios.com/products/das-ende-der-sterne-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976001001jpg-245689.jpg?v=1794225978",
       "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Mutiny 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122950619901jpg-233885.jpg?v=1791544458",
-      "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_neuheiten",
       "source_label": "Leonine – Neuheiten",
@@ -7293,6 +7293,16 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "Zauberhafte Schwestern 2",
+      "url": "https://shop.plaionpictures.com/zauberhafte-schwestern-2-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/2e/f5/a6/1791535410/PRACTICAL%20MAGIC%202%20BD%20Cover%202D.webp?ts=1791535432",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Abstieg zur Hölle",
       "url": "https://shop.plaionpictures.com/abstieg-zur-hoelle-blu-ray",
       "image": "https://shop.plaionpictures.com/media/7a/fb/3c/1793951561/Abstieg-zur-Hlle-BD-FSK.webp?ts=1793951577",
@@ -7373,6 +7383,26 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "PLAION PICTURES",
+      "url": "https://shop.plaionpictures.com/film-neuheiten/",
+      "image": "https://shop.plaionpictures.com/media/33/5a/4d/1789561699/1212762.webp?ts=1789561699",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
+      "title": "Warner Bros",
+      "url": "https://shop.plaionpictures.com/warner-bros/",
+      "image": "https://shop.plaionpictures.com/media/33/5a/4d/1789561699/1212762.webp?ts=1789561699",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Mystery Date - Eine geheimnisvolle Verabredung",
       "url": "https://shop.plaionpictures.com/mystery-date-eine-geheimnisvolle-verabredung-blu-ray",
       "image": "https://shop.plaionpictures.com/media/f8/c7/d2/1789561716/1212761.webp?ts=1789561716",
@@ -7386,26 +7416,6 @@
       "title": "Operation Black Jungle",
       "url": "https://shop.plaionpictures.com/operation-black-jungle-blu-ray",
       "image": "https://shop.plaionpictures.com/media/af/a5/1d/1789561734/1211598.webp?ts=1789561734",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "PLAION PICTURES",
-      "url": "https://shop.plaionpictures.com/film-neuheiten/",
-      "image": "https://shop.plaionpictures.com/media/74/3b/3f/1789561743/1211597.webp?ts=1789561743",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_neuheiten",
-      "source_label": "Plaion Pictures – Neuheiten",
-      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
-    },
-    {
-      "title": "Warner Bros",
-      "url": "https://shop.plaionpictures.com/warner-bros/",
-      "image": "https://shop.plaionpictures.com/media/74/3b/3f/1789561743/1211597.webp?ts=1789561743",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -7703,16 +7713,6 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "Zauberhafte Schwestern 2",
-      "url": "https://shop.plaionpictures.com/zauberhafte-schwestern-2-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/2e/f5/a6/1791535410/PRACTICAL%20MAGIC%202%20BD%20Cover%202D.webp?ts=1791535432",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
       "title": "Digger",
       "url": "https://shop.plaionpictures.com/digger-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/16/71/e5/1792139097/GER%20DIGGER%20Poster.webp?ts=1792139102",
@@ -7763,26 +7763,6 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "Clayface",
-      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/e4/62/eb/1794409097/PP_HTRAB-UHD_2D.webp?ts=1794409105",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Verity - Dunkle Geheimnisse",
-      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/e4/62/eb/1794409097/PP_HTRAB-UHD_2D.webp?ts=1794409105",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
       "title": "Monster Mia",
       "url": "https://shop.plaionpictures.com/monster-mia-dvd",
       "image": "https://shop.plaionpictures.com/media/8a/64/90/1792057025/1108620.webp?ts=1792057029",
@@ -7795,6 +7775,26 @@
     {
       "title": "Die Teufel: The Director’s Cut (Ken Russell) (Collector’s Edition 4K-UHD+2 Blu-rays)(Shop)",
       "url": "https://shop.plaionpictures.com/die-teufel-the-director-s-cut-ken-russell-collector-s-edition-4k-uhd-2-blu-rays-shop",
+      "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Clayface",
+      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Verity - Dunkle Geheimnisse",
+      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
       "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
       "price": "",
       "release_date": "",
@@ -8285,7 +8285,7 @@
     {
       "title": "Das A-Team - Die komplette Serie",
       "url": "https://shop.plaionpictures.com/das-a-team-die-komplette-serie-27-dvds",
-      "image": "https://shop.plaionpictures.com/media/f6/73/dd/1795006556/1212726.webp?ts=1795006565",
+      "image": "https://shop.plaionpictures.com/media/f7/24/db/1797253234/A-Team_DVD_Schuber_2D.webp?ts=1797253238",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -8305,7 +8305,7 @@
     {
       "title": "Monk - Die komplette Serie",
       "url": "https://shop.plaionpictures.com/monk-die-komplette-serie-32-dvds",
-      "image": "https://shop.plaionpictures.com/media/94/57/cf/1795006636/1212728.webp?ts=1795006640",
+      "image": "https://shop.plaionpictures.com/media/2a/ae/a5/1797253330/Monk_DVD_Schuber_2D.webp?ts=1797253333",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -8325,7 +8325,7 @@
     {
       "title": "James Bond - 25-Filme-Collection",
       "url": "https://shop.plaionpictures.com/james-bond-25-filme-collection-25-blu-rays-2-bonus-blu-rays",
-      "image": "https://shop.plaionpictures.com/media/6e/78/5c/1795006738/1216895.webp?ts=1795006742",
+      "image": "https://shop.plaionpictures.com/media/26/e2/3c/1797253428/Vorab2D.webp?ts=1797253432",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
