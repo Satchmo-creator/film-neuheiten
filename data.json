@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T08:19:18Z",
-  "count": 920,
+  "updated": "2026-12-16T04:08:39Z",
+  "count": 922,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -2056,7 +2056,7 @@
       "title": "9½ Wochen - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
       "url": "https://shop.capelight.de/9-Wochen-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6425913",
       "image": "",
-      "price": "",
+      "price": "39,99 €",
       "release_date": "18.02.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -2157,6 +2157,26 @@
       "url": "https://shop.capelight.de/K2-Das-letzte-Abenteuer-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6426375",
       "image": "",
       "price": "39,99 €",
+      "release_date": "08.04.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Erdbeben - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Erdbeben-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426457",
+      "image": "",
+      "price": "",
+      "release_date": "08.04.2027",
+      "source_id": "capelight_vorschau",
+      "source_label": "Capelight – Vorschau",
+      "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Erdbeben - Upgrade-UHD-Blu-ray (Pappstecktasche) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Erdbeben-Upgrade-UHD-Blu-ray-Pappstecktasche-exklusiv-im-capelight-Shop/6426458",
+      "image": "",
+      "price": "14,99 €",
       "release_date": "08.04.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -9015,7 +9035,7 @@
     {
       "title": "Friedhof ohne Kreuze  - Western All’Arrabbiata 4 (Blu-ray+DVD)-exkl Shop",
       "url": "https://shop.plaionpictures.com/friedhof-ohne-kreuze-western-all-arrabbiata-4-blu-ray-dvd-exkl-shop",
-      "image": "https://shop.plaionpictures.com/media/36/7e/d6/1668444479/FriedhofOhneKreuze__Ansicht2D-FSK.jpg?ts=1668444479",
+      "image": "https://shop.plaionpictures.com/media/36/7e/d6/1668444479/FriedhofOhneKreuze__Ansicht2D-FSK.jpg?ts=1797353230",
       "price": "",
       "release_date": "",
       "source_id": "plaion_exclusives",
@@ -9025,7 +9045,7 @@
     {
       "title": "Der Mann aus Virginia (Blu-ray+DVD)-exkl Shop",
       "url": "https://shop.plaionpictures.com/der-mann-aus-virginia-blu-ray-dvd-exkl-shop",
-      "image": "https://shop.plaionpictures.com/media/61/90/03/1668457819/DerMannAusVirginia__Ansicht2D_klein.jpg?ts=1668457819",
+      "image": "https://shop.plaionpictures.com/media/61/90/03/1668457819/DerMannAusVirginia__Ansicht2D_klein.jpg?ts=1797353231",
       "price": "",
       "release_date": "",
       "source_id": "plaion_exclusives",
@@ -9145,7 +9165,7 @@
     {
       "title": "Old Henry",
       "url": "https://shop.plaionpictures.com/old-henry-4kuhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/70/cc/fb/1665493417/Old-Henry_MediaBook_2D_Packshot_UHD_Sticker.jpg?ts=1665493417",
+      "image": "https://shop.plaionpictures.com/media/70/cc/fb/1665493417/Old-Henry_MediaBook_2D_Packshot_UHD_Sticker.jpg?ts=1797353156",
       "price": "",
       "release_date": "",
       "source_id": "plaion_sale",
