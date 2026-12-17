@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T10:47:58Z",
-  "count": 911,
+  "updated": "2026-12-17T17:05:26Z",
+  "count": 943,
   "products": [
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
@@ -1976,7 +1976,7 @@
       "title": "Erdbeben - Limitiertes 3-Disc-Mediabook (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
       "url": "https://shop.capelight.de/Erdbeben-Limitiertes-3-Disc-Mediabook-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426457",
       "image": "",
-      "price": "",
+      "price": "37,99 €",
       "release_date": "08.04.2027",
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
@@ -1991,6 +1991,256 @@
       "source_id": "capelight_vorschau",
       "source_label": "Capelight – Vorschau",
       "source_url": "https://shop.capelight.de/VORSCHAU/"
+    },
+    {
+      "title": "Land of Bad (UHD-Blu-ray)",
+      "url": "https://shop.capelight.de/Land-of-Bad-UHD-Blu-ray/6424164",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Limitiertes 3-Disc-Mediabook – Cover A (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-Limitiertes-3-Disc-Mediabook-Cover-A-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6425756",
+      "image": "",
+      "price": "39,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Limitiertes 3-Disc-Mediabook – Cover B (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-Limitiertes-3-Disc-Mediabook-Cover-B-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6425757",
+      "image": "",
+      "price": "39,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Limitiertes 3-Disc-SteelBook® – Cover A (4K Ultra HD + Blu-ray + Bonus-Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-Limitiertes-3-Disc-SteelBook-Cover-A-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray/6425758",
+      "image": "",
+      "price": "37,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Limitiertes 3-Disc-Steelbook® – Cover B (4k Ultra Hd + Blu-Ray + Bonus-Blu-Ray)",
+      "url": "https://shop.capelight.de/Terminator-Limitiertes-3-Disc-Steelbook-Cover-B-4k-Ultra-Hd-Blu-Ray-Bonus-Blu-Ray/6425759",
+      "image": "",
+      "price": "37,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Full Set „TERMINATOR“: 3-Disc-Mediabooks – Cover A + B und 3-Disc-SteelBooks® – Cover A + B (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Full-Set-TERMINATOR-3-Disc-Mediabooks-Cover-A-B-und-3-Disc-SteelBooks-Cover-A-B-UHD-Blu-ray/6425762",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Mediabook-Set „TERMINATOR“: 3-Disc-Mediabooks – Cover A + B (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Mediabook-Set-TERMINATOR-3-Disc-Mediabooks-Cover-A-B-exklusiv-im-capelight-Shop-UHD-Blu-ray/6425760",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "SteelBook®-Set „TERMINATOR“: 3-Disc-SteelBooks® – Cover A + B (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/SteelBook-Set-TERMINATOR-3-Disc-SteelBooks-Cover-A-B-exklusiv-im-capelight-Shop-UHD-Blu-ray/6425761",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - 3-Disc-Mediabook – Cover A und 3-Disc-SteelBook® – Cover A (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-3-Disc-Mediabook-Cover-A-und-3-Disc-SteelBook-Cover-A-exklusiv-im-capelight-Shop-UHD-Blu-ray/6426089",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - 3-Disc-Mediabook – Cover A und 3-Disc-SteelBook® – Cover B (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-3-Disc-Mediabook-Cover-A-und-3-Disc-SteelBook-Cover-B-exklusiv-im-capelight-Shop-UHD-Blu-ray/6426090",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - 3-Disc-Mediabook – Cover B und 3-Disc-SteelBook® – Cover A (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-3-Disc-Mediabook-Cover-B-und-3-Disc-SteelBook-Cover-A-exklusiv-im-capelight-Shop-UHD-Blu-ray/6426091",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - 3-Disc-Mediabook – Cover B und 3-Disc-SteelBook® – Cover B (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Terminator-3-Disc-Mediabook-Cover-B-und-3-Disc-SteelBook-Cover-B-exklusiv-im-capelight-Shop-UHD-Blu-ray/6426092",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Ultimate Edition mit Mediabook Cover A (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Terminator-Ultimate-Edition-mit-Mediabook-Cover-A-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426086",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - Ultimate Edition mit Mediabook Cover B (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Terminator-Ultimate-Edition-mit-Mediabook-Cover-B-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426093",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - ICONART™ mit SteelBook® – Cover A (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Terminator-ICONART-mit-SteelBook-Cover-A-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426087",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Terminator - ICONART™ mit SteelBook® – Cover B (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
+      "url": "https://shop.capelight.de/Terminator-ICONART-mit-SteelBook-Cover-B-4K-Ultra-HD-Blu-ray-Bonus-Blu-ray-exklusiv-im-capelight-Shop/6426162",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Coyote vs. ACME - Limitiertes 2-Disc-Mediabook (4K Ultra HD + Blu-ray)",
+      "url": "https://shop.capelight.de/Coyote-vs.-ACME-Limitiertes-2-Disc-Mediabook-4K-Ultra-HD-Blu-ray/6426166",
+      "image": "",
+      "price": "34,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Coyote vs. ACME - Limitiertes 2-Disc-SteelBook® (4K Ultra HD + Blu-ray)",
+      "url": "https://shop.capelight.de/Coyote-vs.-ACME-Limitiertes-2-Disc-SteelBook-4K-Ultra-HD-Blu-ray/6426179",
+      "image": "",
+      "price": "34,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Coyote vs. ACME (Blu-ray)",
+      "url": "https://shop.capelight.de/Coyote-vs.-ACME-Blu-ray/6426167",
+      "image": "",
+      "price": "17,99 €",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Set 1 „COYOTE VS. ACME“: Mediabook und SteelBook® (exklusiv im capelight-Shop) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/Set-1-COYOTE-VS.-ACME-Mediabook-und-SteelBook-exklusiv-im-capelight-Shop-UHD-Blu-ray/6426275",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "MadS – Im Rausch der Nacht (UHD-Blu-ray)",
+      "url": "https://shop.capelight.de/MadS-Im-Rausch-der-Nacht-UHD-Blu-ray/6424876",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "The Assessment (4K Ultra HD) (UHD Blu-ray)",
+      "url": "https://shop.capelight.de/The-Assessment-4K-Ultra-HD-UHD-Blu-ray/6424955",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Hackers – Im Netz des FBI (UHD-Blu-ray)",
+      "url": "https://shop.capelight.de/Hackers-Im-Netz-des-FBI-UHD-Blu-ray/6425180",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "We Bury the Dead (UHD-Blu-ray)",
+      "url": "https://shop.capelight.de/We-Bury-the-Dead-UHD-Blu-ray/6425666",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
+    },
+    {
+      "title": "Wege zum Ruhm (UHD-Blu-ray)",
+      "url": "https://shop.capelight.de/Wege-zum-Ruhm-UHD-Blu-ray/6425852",
+      "image": "",
+      "price": "",
+      "release_date": "17.12.2026",
+      "source_id": "capelight_neuheiten",
+      "source_label": "Capelight – Neuheiten",
+      "source_url": "https://shop.capelight.de/NEUHEITEN/"
     },
     {
       "title": "Geballte Ladung – Double Impact - Limitiertes 3-Disc-SteelBook® (4K Ultra HD + Blu-ray + Bonus-Blu-ray) (exklusiv im capelight-Shop)",
@@ -7533,6 +7783,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Dune: Trilogy Edition",
+      "url": "https://shop.plaionpictures.com/dune-trilogy-edition-steelbook-collection-3-4k-uhds-3-blu-rays-shop",
+      "image": "https://shop.plaionpictures.com/media/34/c5/8b/1797503927/Dune-13.webp?ts=1797503935",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Violent Night - Eine tödliche Bescherung",
       "url": "https://shop.plaionpictures.com/violent-night-eine-toedliche-bescherung-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/92/be/39/1796218497/A1_ViolentNight2_2D_UHD_Litho_ProductShot_SG.webp?ts=1796218500",
@@ -7543,9 +7803,9 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "How to Rob a Bank",
-      "url": "https://shop.plaionpictures.com/how-to-rob-a-bank-dvd",
-      "image": "https://shop.plaionpictures.com/media/9e/84/bf/1794409030/PP_HTRAB-DVD_2D.webp?ts=1794409046",
+      "title": "Dune: Part Three",
+      "url": "https://shop.plaionpictures.com/dune-part-three-steelbook-a-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/a5/dd/08/1797434420/DUNE_Part_Three_SteelBook_A_DE_2D.webp?ts=1797434426",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7553,9 +7813,9 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
-      "title": "Der Kater mit Hut",
-      "url": "https://shop.plaionpictures.com/der-kater-mit-hut-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/90/bf/d3/1796825199/Der_Kater_mit_Hut_Blu-ray_DE_2D.webp?ts=1796825202",
+      "title": "Rumble in the Bronx",
+      "url": "https://shop.plaionpictures.com/rumble-in-the-bronx-steelbook-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/0a/a3/92/1797434725/Rumble-In-The-Bronx__Steelbook-2D_PreCOVER_DE.webp?ts=1797434730",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7566,6 +7826,36 @@
       "title": "Geister",
       "url": "https://shop.plaionpictures.com/geister-dvd",
       "image": "https://shop.plaionpictures.com/media/72/78/72/1794217483/Geister_DVD-Inlay2D.webp?ts=1794217492",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Lloronas Fluch",
+      "url": "https://shop.plaionpictures.com/lloronas-fluch-steelbook-4k-uhd",
+      "image": "https://shop.plaionpictures.com/media/c6/bf/41/1797434650/CurseOfLaLlorona__Steelbook-2D_PreCOVER_DE.webp?ts=1797434653",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Clayface",
+      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/b9/0d/63/1794217516/Geister_BD-Inlay2D.webp?ts=1794217523",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Verity - Dunkle Geheimnisse",
+      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/b9/0d/63/1794217516/Geister_BD-Inlay2D.webp?ts=1794217523",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7585,26 +7875,6 @@
     {
       "title": "Die Teufel: The Director’s Cut (Ken Russell) (Collector’s Edition 4K-UHD+2 Blu-rays)(Shop)",
       "url": "https://shop.plaionpictures.com/die-teufel-the-director-s-cut-ken-russell-collector-s-edition-4k-uhd-2-blu-rays-shop",
-      "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Clayface",
-      "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Verity - Dunkle Geheimnisse",
-      "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
       "image": "https://shop.plaionpictures.com/media/e2/86/db/1796126077/DieTeufel__BoxD_2D.webp?ts=1796126080",
       "price": "",
       "release_date": "",
@@ -7636,6 +7906,16 @@
       "title": "Die unglaublichen Abenteuer des Herkules",
       "url": "https://shop.plaionpictures.com/die-unglaublichen-abenteuer-des-herkules-dvd",
       "image": "https://shop.plaionpictures.com/media/59/89/72/1796805211/1217976.webp?ts=1796805213",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Carolina Caroline - Auf der Flucht",
+      "url": "https://shop.plaionpictures.com/carolina-caroline-auf-der-flucht-dvd",
+      "image": "https://shop.plaionpictures.com/media/b7/d6/29/1797434822/Carolina_DVD_2D.webp?ts=1797434833",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7713,6 +7993,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Der Kater mit Hut",
+      "url": "https://shop.plaionpictures.com/der-kater-mit-hut-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/90/bf/d3/1796825199/Der_Kater_mit_Hut_Blu-ray_DE_2D.webp?ts=1796825202",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Der frechste Troll der Welt",
       "url": "https://shop.plaionpictures.com/der-frechste-troll-der-welt-dvd",
       "image": "https://shop.plaionpictures.com/media/55/cd/bd/1793803223/1215521.webp?ts=1793803230",
@@ -7756,6 +8046,16 @@
       "title": "Chopin - Eine Sonate in Paris",
       "url": "https://shop.plaionpictures.com/chopin-eine-sonate-in-paris-special-edition-blu-ray-dvd",
       "image": "https://shop.plaionpictures.com/media/1a/2f/b5/1792653487/1214675.webp?ts=1792653490",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "How to Rob a Bank",
+      "url": "https://shop.plaionpictures.com/how-to-rob-a-bank-dvd",
+      "image": "https://shop.plaionpictures.com/media/9e/84/bf/1794409030/PP_HTRAB-DVD_2D.webp?ts=1794409046",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7863,6 +8163,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Mystic River",
+      "url": "https://shop.plaionpictures.com/mystic-river-steelbook-4k-uhd",
+      "image": "https://shop.plaionpictures.com/media/d4/b1/c5/1797434555/MysticRiver__Steelbook-2D__D.webp?ts=1797434564",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Sturmfahrt nach Alaska",
       "url": "https://shop.plaionpictures.com/sturmfahrt-nach-alaska-new-edition-2026-blu-ray",
       "image": "https://shop.plaionpictures.com/media/ef/e9/a4/1794408277/Sturmfhrt-nach-Alaska_BD-2D.webp?ts=1794408283",
@@ -7886,6 +8196,16 @@
       "title": "Other Mommy",
       "url": "https://shop.plaionpictures.com/other-mommy-dvd",
       "image": "https://shop.plaionpictures.com/media/c4/36/22/1795012613/OtherMommy_DVD_2D_%281%29.webp?ts=1795012622",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Obsession - Du sollst mich lieben",
+      "url": "https://shop.plaionpictures.com/obsession-du-sollst-mich-lieben-steelbook-4k-uhd-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/79/9b/6d/1797434955/OBSESSION_STLBK_2D_PACKSHOT_NO_CARD.webp?ts=1797434962",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
