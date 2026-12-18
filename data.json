@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-18T14:43:12Z",
-  "count": 943,
+  "updated": "2026-12-18T19:30:31Z",
+  "count": 945,
   "products": [
+    {
+      "title": "Avatar: Fire and Ash Collector's Edition 4K UHD + Blu-ray (Lim. Digipack)",
+      "url": "https://shop.leoninestudios.com/products/avatar-fire-and-ash-collector-s-edition-4k-uhd-blu-ray-lim-digipack",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/avatar-faauhdcollectors-edition2dlow-res-rgb11547803410419006016jpg-257769.jpg?v=1797619223",
+      "price": "49,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Avatar: Fire and Ash  3D Blu-ray + 2D Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/avatar-fire-and-ash-3d-blu-ray-2d-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/avatar-faa3d-bdoring2dfrontrgb300dpi6680302287714137462jpg-258085.jpg?v=1797619234",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
     {
       "title": "Tropic Thunder 4K UHD + Blu-ray",
       "url": "https://shop.leoninestudios.com/products/tropic-thunder-4k-uhd-blu-ray",
