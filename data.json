@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:28:33Z",
+  "updated": "2026-12-19T15:41:30Z",
   "count": 945,
   "products": [
     {
@@ -791,6 +791,146 @@
       "source_id": "leonine_vorbestellungen",
       "source_label": "Leonine – Vorbestellungen",
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Stirb langsam 2 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/stirb-langsam-2-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573459701jpg-235533.jpg?v=1792406795",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Stirb langsam 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/stirb-langsam-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573449801jpg-235827.jpg?v=1792406806",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Stirb langsam - Jetzt erst recht 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/stirb-langsam-jetzt-erst-recht-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4013575734696_01.jpg?v=1792407985",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Mutiny 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mutinyo-cardmitj-cardpackshot2djpg-224438.jpg?v=1789043206",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Mutiny Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/mutiny-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mutinybd2ddiginiujpg-224348.jpg?v=1789043219",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Mutiny 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122950619901jpg-233885.jpg?v=1791544458",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Resident Evil (2026) 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973137901jpg-255679.jpg?v=1796737704",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Resident Evil (2026) Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973131701jpg-228632.jpg?v=1790259489",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Resident Evil (2026) 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973139301jpg-228822.jpg?v=1790259498",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Das Ende der Sterne 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/das-ende-der-sterne-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976009601jpg-245485.jpg?v=1794225968",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Die Chroniken von Narnia - Der König von Narnia UHD+BD (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/die-chroniken-von-narnia-der-k-nig-von-narnia-uhd-bd-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4013575734399-die-chroniken-von-narnia-der-knig-von-narnia-uhdbd-lim-steelbook01jpg-241873.jpg?v=1793028781",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Das Ende der Sterne Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/das-ende-der-sterne-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976001001jpg-245689.jpg?v=1794225978",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Wasteman Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/wasteman-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122966981801jpg-231567.jpg?v=1791199492",
+      "price": "14,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Oh La La 2: Neue Tests, neues Chaos Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/oh-la-la-2-neue-tests-neues-chaos-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972671901jpg-219159.jpg?v=1787661290",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
     },
     {
       "title": "Freitag, der 13. - 8 Movie Collection Blu-ray",
@@ -1707,146 +1847,6 @@
       "url": "https://shop.leoninestudios.com/products/dutton-ranch-staffel-1-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976276201jpg-226768.jpg?v=1790151567",
       "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Mutiny 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mutinyo-cardmitj-cardpackshot2djpg-224438.jpg?v=1789043206",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Oh La La 2: Neue Tests, neues Chaos Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/oh-la-la-2-neue-tests-neues-chaos-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972671901jpg-219159.jpg?v=1787661290",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Das Ende der Sterne 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/das-ende-der-sterne-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976009601jpg-245485.jpg?v=1794225968",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Mutiny Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/mutiny-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mutinybd2ddiginiujpg-224348.jpg?v=1789043219",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Die Chroniken von Narnia - Der König von Narnia UHD+BD (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/die-chroniken-von-narnia-der-k-nig-von-narnia-uhd-bd-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4013575734399-die-chroniken-von-narnia-der-knig-von-narnia-uhdbd-lim-steelbook01jpg-241873.jpg?v=1793028781",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Das Ende der Sterne Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/das-ende-der-sterne-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976001001jpg-245689.jpg?v=1794225978",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Mutiny 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/mutiny-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122950619901jpg-233885.jpg?v=1791544458",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Resident Evil (2026) Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973131701jpg-228632.jpg?v=1790259489",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Resident Evil (2026) 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973137901jpg-255679.jpg?v=1796737704",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Stirb langsam 2 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/stirb-langsam-2-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573459701jpg-235533.jpg?v=1792406795",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Resident Evil (2026) 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/resident-evil-2026-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973139301jpg-228822.jpg?v=1790259498",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Wasteman Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/wasteman-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122966981801jpg-231567.jpg?v=1791199492",
-      "price": "14,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Stirb langsam - Jetzt erst recht 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/stirb-langsam-jetzt-erst-recht-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4013575734696_01.jpg?v=1792407985",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Stirb langsam 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/stirb-langsam-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573449801jpg-235827.jpg?v=1792406806",
-      "price": "34,99 €",
       "release_date": "",
       "source_id": "leonine_neuheiten",
       "source_label": "Leonine – Neuheiten",
