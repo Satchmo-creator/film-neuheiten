@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:01:04Z",
+  "updated": "2026-12-22T18:48:51Z",
   "count": 923,
   "products": [
     {
@@ -383,16 +383,6 @@
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
     },
     {
-      "title": "Die Namensbox (3 DVDs)",
-      "url": "https://shop.leoninestudios.com/products/die-namensbox-3-dvds",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573205001jpg-246505.jpg?v=1794226026",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
       "title": "The Uprising - Für die Freiheit Blu-ray",
       "url": "https://shop.leoninestudios.com/products/the-uprising-f-r-die-freiheit-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122955791701jpg-247352.jpg?v=1794824355",
@@ -463,46 +453,6 @@
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
     },
     {
-      "title": "Die Snoopy Show, Staffel 1-3",
-      "url": "https://shop.leoninestudios.com/products/die-snoopy-show-staffel-1-3",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229702355_01.jpg?v=1792412305",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Die Snoopy Show, Staffel 1-3 Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/die-snoopy-show-staffel-1-3-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122970236201jpg-236121.jpg?v=1792408922",
-      "price": "39,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Babylon Berlin - Komplettbox St. 1-5 Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/babylon-berlin-komplettbox-st-1-5-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122900763401jpg-236452.jpg?v=1792412132",
-      "price": "79,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Babylon Berlin - Komplettbox St. 1-5",
-      "url": "https://shop.leoninestudios.com/products/babylon-berlin-komplettbox-st-1-5",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122900763401jpg-236452.jpg?v=1792412132",
-      "price": "69,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
       "title": "Street Fighter 4K UHD + Blu-ray",
       "url": "https://shop.leoninestudios.com/products/street-fighter-4k-uhd-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983179601jpg-234659.jpg?v=1792049156",
@@ -517,26 +467,6 @@
       "url": "https://shop.leoninestudios.com/products/street-fighter-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983171001jpg-234462.jpg?v=1792049146",
       "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Trek: Starfleet Academy - Staffel 1 Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/star-trek-starfleet-academy-staffel-1-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976266301jpg-231003.jpg?v=1791194431",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Trek: Starfleet Academy - Staffel 1",
-      "url": "https://shop.leoninestudios.com/products/star-trek-starfleet-academy-staffel-1",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976265601jpg-231238.jpg?v=1791194450",
-      "price": "24,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
       "source_label": "Leonine – Vorbestellungen",
@@ -613,16 +543,6 @@
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
     },
     {
-      "title": "Mrs. Doubtfire - Das stachelige Kindermädchen 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/mrs-doubtfire-das-stachelige-kinderm-dchen-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573349101jpg-220078.jpg?v=1788442446",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
       "title": "Das gewisse Etwas Blu-ray",
       "url": "https://shop.leoninestudios.com/products/das-gewisse-etwas-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122973121801jpg-220618.jpg?v=1788505197",
@@ -633,100 +553,10 @@
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
     },
     {
-      "title": "The Crow - Die Krähe 4K UHD + Blu-ray Lim. SteelBook (exkl. LEONINE Shop)",
-      "url": "https://shop.leoninestudios.com/products/the-crow-die-kr-he-4k-uhd-blu-ray-lim-steelbook-exkl-leonine-shop",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/crowtacosbuhdbdpackshotfrontcmykjpg-237896.jpg?v=1792745955",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
       "title": "Avatar: The Way of Water 3D Blu-ray (3D/2D)",
       "url": "https://shop.leoninestudios.com/products/avatar-the-way-of-water-3d-blu-ray-3d-2d",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/8717418615444_01.jpg?v=1770629197",
       "price": "24,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Hungry Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/hungry-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972831701jpg-217230.jpg?v=1787040792",
-      "price": "14,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Tulsa King - Staffel 3 (3 DVDs)",
-      "url": "https://shop.leoninestudios.com/products/tulsa-king-staffel-3-3-dvds",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972585901jpg-214827.jpg?v=1786008070",
-      "price": "19,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Avatar Ultimate 3-Movie-Collection [4K UHD + Blu-ray + Bonus]",
-      "url": "https://shop.leoninestudios.com/products/avatar-ultimate-3-movie-collection-4k-uhd-blu-ray-bonus",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969032401jpg-211678.jpg?v=1785153391",
-      "price": "179,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray (Lim. Beskar Collector's Edition)",
-      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray-lim-beskar-collector-s-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mandalorian-and-grogu-germany-retail-uhd-exploded-packshot-ahigh-res-rgbpng-213837_cc9ea324-0777-427f-8474-362247d65651.png?v=1785936012",
-      "price": "149,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray (Lim. Steelbook)",
-      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray-lim-steelbook",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969309701jpg-209003.jpg?v=1784700566",
-      "price": "34,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969308001jpg-209487.jpg?v=1784702591",
-      "price": "29,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Wars: The Mandalorian and Grogu Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969301101jpg-209571.jpg?v=1784703831",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "Star Wars: The Mandalorian and Grogu",
-      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969300401jpg-209739.jpg?v=1784703839",
-      "price": "14,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
       "source_label": "Leonine – Vorbestellungen",
@@ -763,30 +593,10 @@
       "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
     },
     {
-      "title": "Mother Mary Blu-ray",
-      "url": "https://shop.leoninestudios.com/products/mother-mary-blu-ray",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mothermarybd2ddiginiujpg-215790.jpg?v=1786091458",
-      "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
       "title": "Whistle Blu-ray",
       "url": "https://shop.leoninestudios.com/products/whistle-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229453110_01.jpg?v=1778058419",
       "price": "17,99 €",
-      "release_date": "",
-      "source_id": "leonine_vorbestellungen",
-      "source_label": "Leonine – Vorbestellungen",
-      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
-    },
-    {
-      "title": "The Agency - Staffel 1",
-      "url": "https://shop.leoninestudios.com/products/the-agency-staffel-1",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976286101jpg-231379.jpg?v=1791199126",
-      "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_vorbestellungen",
       "source_label": "Leonine – Vorbestellungen",
@@ -957,6 +767,16 @@
       "url": "https://shop.leoninestudios.com/products/die-geister-die-ich-rief-4k-uhd-blu-ray-lim-steelbook",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573389701jpg-218889.jpg?v=1787661275",
       "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray (Lim. Beskar Collector's Edition)",
+      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray-lim-beskar-collector-s-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mandalorian-and-grogu-germany-retail-uhd-exploded-packshot-ahigh-res-rgbpng-213837_cc9ea324-0777-427f-8474-362247d65651.png?v=1785936012",
+      "price": "149,99 €",
       "release_date": "",
       "source_id": "leonine_neuheiten",
       "source_label": "Leonine – Neuheiten",
@@ -1633,6 +1453,16 @@
       "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
     },
     {
+      "title": "Hungry Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/hungry-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972831701jpg-217230.jpg?v=1787040792",
+      "price": "14,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
       "title": "The Invite Blu-ray",
       "url": "https://shop.leoninestudios.com/products/the-invite-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122974481201jpg-217142.jpg?v=1787040782",
@@ -1847,6 +1677,176 @@
       "url": "https://shop.leoninestudios.com/products/dutton-ranch-staffel-1-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976276201jpg-226768.jpg?v=1790151567",
       "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray (Lim. Steelbook)",
+      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray-lim-steelbook",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969309701jpg-209003.jpg?v=1784700566",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Wars: The Mandalorian and Grogu 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969308001jpg-209487.jpg?v=1784702591",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Mother Mary Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/mother-mary-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/mothermarybd2ddiginiujpg-215790.jpg?v=1786091458",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Wars: The Mandalorian and Grogu Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969301101jpg-209571.jpg?v=1784703831",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Tulsa King - Staffel 3 (3 DVDs)",
+      "url": "https://shop.leoninestudios.com/products/tulsa-king-staffel-3-3-dvds",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122972585901jpg-214827.jpg?v=1786008070",
+      "price": "19,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Wars: The Mandalorian and Grogu",
+      "url": "https://shop.leoninestudios.com/products/star-wars-the-mandalorian-and-grogu",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969300401jpg-209739.jpg?v=1784703839",
+      "price": "14,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Avatar Ultimate 3-Movie-Collection [4K UHD + Blu-ray + Bonus]",
+      "url": "https://shop.leoninestudios.com/products/avatar-ultimate-3-movie-collection-4k-uhd-blu-ray-bonus",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122969032401jpg-211678.jpg?v=1785153391",
+      "price": "179,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Mrs. Doubtfire - Das stachelige Kindermädchen 4K UHD + Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/mrs-doubtfire-das-stachelige-kinderm-dchen-4k-uhd-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573349101jpg-220078.jpg?v=1788442446",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Trek: Starfleet Academy - Staffel 1 Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/star-trek-starfleet-academy-staffel-1-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976266301jpg-231003.jpg?v=1791194431",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Star Trek: Starfleet Academy - Staffel 1",
+      "url": "https://shop.leoninestudios.com/products/star-trek-starfleet-academy-staffel-1",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976265601jpg-231238.jpg?v=1791194450",
+      "price": "24,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "The Crow - Die Krähe 4K UHD + Blu-ray Lim. SteelBook (exkl. LEONINE Shop)",
+      "url": "https://shop.leoninestudios.com/products/the-crow-die-kr-he-4k-uhd-blu-ray-lim-steelbook-exkl-leonine-shop",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/crowtacosbuhdbdpackshotfrontcmykjpg-237896.jpg?v=1792745955",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Babylon Berlin - Komplettbox St. 1-5",
+      "url": "https://shop.leoninestudios.com/products/babylon-berlin-komplettbox-st-1-5",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122900763401jpg-236452.jpg?v=1792412132",
+      "price": "69,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Die Namensbox (3 DVDs)",
+      "url": "https://shop.leoninestudios.com/products/die-namensbox-3-dvds",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573205001jpg-246505.jpg?v=1794226026",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "The Agency - Staffel 1",
+      "url": "https://shop.leoninestudios.com/products/the-agency-staffel-1",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122976286101jpg-231379.jpg?v=1791199126",
+      "price": "29,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Die Snoopy Show, Staffel 1-3 Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/die-snoopy-show-staffel-1-3-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122970236201jpg-236121.jpg?v=1792408922",
+      "price": "39,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Die Snoopy Show, Staffel 1-3",
+      "url": "https://shop.leoninestudios.com/products/die-snoopy-show-staffel-1-3",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229702355_01.jpg?v=1792412305",
+      "price": "34,99 €",
+      "release_date": "",
+      "source_id": "leonine_neuheiten",
+      "source_label": "Leonine – Neuheiten",
+      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
+    },
+    {
+      "title": "Babylon Berlin - Komplettbox St. 1-5 Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/babylon-berlin-komplettbox-st-1-5-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122900763401jpg-236452.jpg?v=1792412132",
+      "price": "79,99 €",
       "release_date": "",
       "source_id": "leonine_neuheiten",
       "source_label": "Leonine – Neuheiten",
