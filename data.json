@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-23T12:01:48Z",
-  "count": 926,
+  "updated": "2026-12-23T19:28:03Z",
+  "count": 924,
   "products": [
+    {
+      "title": "Angry Birds 3: Der Film",
+      "url": "https://shop.leoninestudios.com/products/angry-birds-3-der-film",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983160401jpg-258635.jpg?v=1798027359",
+      "price": "14,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
+    {
+      "title": "Angry Birds 3: Der Film Blu-ray",
+      "url": "https://shop.leoninestudios.com/products/angry-birds-3-der-film-blu-ray",
+      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983161101jpg-258431.jpg?v=1798027353",
+      "price": "17,99 €",
+      "release_date": "",
+      "source_id": "leonine_vorbestellungen",
+      "source_label": "Leonine – Vorbestellungen",
+      "source_url": "https://shop.leoninestudios.com/collections/jetzt-vorbestellen"
+    },
     {
       "title": "Avatar: Fire and Ash Collector's Edition 4K UHD + Blu-ray (Lim. Digipack)",
       "url": "https://shop.leoninestudios.com/products/avatar-fire-and-ash-collector-s-edition-4k-uhd-blu-ray-lim-digipack",
@@ -2578,46 +2598,6 @@
       "image": "",
       "price": "17,99 €",
       "release_date": "01.10.2026",
-      "source_id": "capelight_neuheiten",
-      "source_label": "Capelight – Neuheiten",
-      "source_url": "https://shop.capelight.de/NEUHEITEN/"
-    },
-    {
-      "title": "Wege zum Ruhm - Limitiertes 2-Disc-Mediabook (4K Ultra HD + Blu-ray)",
-      "url": "https://shop.capelight.de/Wege-zum-Ruhm-Limitiertes-2-Disc-Mediabook-4K-Ultra-HD-Blu-ray/6425819",
-      "image": "",
-      "price": "34,99 €",
-      "release_date": "24.09.2026",
-      "source_id": "capelight_neuheiten",
-      "source_label": "Capelight – Neuheiten",
-      "source_url": "https://shop.capelight.de/NEUHEITEN/"
-    },
-    {
-      "title": "Wege zum Ruhm (Blu-ray)",
-      "url": "https://shop.capelight.de/Wege-zum-Ruhm-Blu-ray/6425853",
-      "image": "",
-      "price": "17,99 €",
-      "release_date": "24.09.2026",
-      "source_id": "capelight_neuheiten",
-      "source_label": "Capelight – Neuheiten",
-      "source_url": "https://shop.capelight.de/NEUHEITEN/"
-    },
-    {
-      "title": "Das Kartell - Brothers under Fire (UHD-Blu-ray)",
-      "url": "https://shop.capelight.de/Das-Kartell-Brothers-under-Fire-UHD-Blu-ray/6425777",
-      "image": "",
-      "price": "24,99 €",
-      "release_date": "24.09.2026",
-      "source_id": "capelight_neuheiten",
-      "source_label": "Capelight – Neuheiten",
-      "source_url": "https://shop.capelight.de/NEUHEITEN/"
-    },
-    {
-      "title": "Das Kartell - Brothers under Fire (Blu-ray)",
-      "url": "https://shop.capelight.de/Das-Kartell-Brothers-under-Fire-Blu-ray/6425778",
-      "image": "",
-      "price": "17,99 €",
-      "release_date": "24.09.2026",
       "source_id": "capelight_neuheiten",
       "source_label": "Capelight – Neuheiten",
       "source_url": "https://shop.capelight.de/NEUHEITEN/"
