@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T04:56:48Z",
-  "count": 923,
+  "updated": "2026-12-23T12:01:48Z",
+  "count": 926,
   "products": [
     {
       "title": "Avatar: Fire and Ash Collector's Edition 4K UHD + Blu-ray (Lim. Digipack)",
@@ -1167,16 +1167,6 @@
       "url": "https://shop.leoninestudios.com/products/the-strangers-chapter-3-blu-ray",
       "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/Strangers3_BD_2D_Packshot.jpg?v=1775811224",
       "price": "14,99 €",
-      "release_date": "",
-      "source_id": "leonine_neuheiten",
-      "source_label": "Leonine – Neuheiten",
-      "source_url": "https://shop.leoninestudios.com/collections/neuheiten/Neuheiten"
-    },
-    {
-      "title": "Top Gun - Sie fürchten weder Tod noch Teufel 4K UHD + Blu-ray Lim. Steelbook",
-      "url": "https://shop.leoninestudios.com/products/top-gun-sie-furchten-weder-tod-noch-teufel-4k-uhd-blu-ray-lim-st",
-      "image": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4013575730193_01.png?v=1773669055",
-      "price": "29,99 €",
       "release_date": "",
       "source_id": "leonine_neuheiten",
       "source_label": "Leonine – Neuheiten",
@@ -7773,6 +7763,16 @@
       "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
     },
     {
+      "title": "Jumanji: Open World",
+      "url": "https://shop.plaionpictures.com/jumanji-open-world-dvd",
+      "image": "https://shop.plaionpictures.com/media/6c/8c/54/1797867212/Jumanji_DVD_2D.webp?ts=1797867215",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
       "title": "Geister",
       "url": "https://shop.plaionpictures.com/geister-dvd",
       "image": "https://shop.plaionpictures.com/media/72/78/72/1794217483/Geister_DVD-Inlay2D.webp?ts=1794217492",
@@ -7795,7 +7795,7 @@
     {
       "title": "Clayface",
       "url": "https://shop.plaionpictures.com/clayface-4k-uhd-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/b9/0d/63/1794217516/Geister_BD-Inlay2D.webp?ts=1794217523",
+      "image": "https://shop.plaionpictures.com/media/ed/38/13/1797434297/Dune_3_DVD_DE_2D_v3.webp?ts=1797434301",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7805,7 +7805,7 @@
     {
       "title": "Die Odyssee",
       "url": "https://shop.plaionpictures.com/die-odyssee-collector-s-edition-4k-uhd-2-blu-rays-shop-exkl",
-      "image": "https://shop.plaionpictures.com/media/b9/0d/63/1794217516/Geister_BD-Inlay2D.webp?ts=1794217523",
+      "image": "https://shop.plaionpictures.com/media/ed/38/13/1797434297/Dune_3_DVD_DE_2D_v3.webp?ts=1797434301",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7815,7 +7815,17 @@
     {
       "title": "Verity - Dunkle Geheimnisse",
       "url": "https://shop.plaionpictures.com/verity-dunkle-geheimnisse-blu-ray",
-      "image": "https://shop.plaionpictures.com/media/b9/0d/63/1794217516/Geister_BD-Inlay2D.webp?ts=1794217523",
+      "image": "https://shop.plaionpictures.com/media/ed/38/13/1797434297/Dune_3_DVD_DE_2D_v3.webp?ts=1797434301",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "You Can See Everything",
+      "url": "https://shop.plaionpictures.com/you-can-see-everything-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/2d/97/eb/1797867052/YouCanSeeEverything_BD_2D.webp?ts=1797867058",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -7896,6 +7906,16 @@
       "title": "Kill Bill: The Whole Bloody Affair",
       "url": "https://shop.plaionpictures.com/kill-bill-the-whole-bloody-affair-2-4k-uhds-2-blu-rays",
       "image": "https://shop.plaionpictures.com/media/8e/f8/87/1796805689/1218152.webp?ts=1796805693",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "Ramayana: Rise of a Legend",
+      "url": "https://shop.plaionpictures.com/ramayana-rise-of-a-legend-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/0c/bc/36/1797866923/Ramayana_BD_Fullsleeve_2D_VORABCOVER.webp?ts=1797866926",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
@@ -8166,6 +8186,16 @@
       "title": "Obsession - Du sollst mich lieben",
       "url": "https://shop.plaionpictures.com/obsession-du-sollst-mich-lieben-steelbook-4k-uhd-blu-ray",
       "image": "https://shop.plaionpictures.com/media/79/9b/6d/1797434955/OBSESSION_STLBK_2D_PACKSHOT_NO_CARD.webp?ts=1797434962",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_vorbesteller",
+      "source_label": "Plaion Pictures – Vorbesteller",
+      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
+    },
+    {
+      "title": "President Curtis",
+      "url": "https://shop.plaionpictures.com/president-curtis-blu-ray",
+      "image": "https://shop.plaionpictures.com/media/58/47/c6/1797866831/PRESIDENT%20CURTIS_S1_BD_2D.webp?ts=1797866838",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
