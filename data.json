@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:15:17Z",
+  "updated": "2026-12-31T18:25:52Z",
   "count": 915,
   "products": [
     {
@@ -7253,6 +7253,16 @@
       "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
     },
     {
+      "title": "Michael Jackson: This is it",
+      "url": "https://shop.plaionpictures.com/michael-jackson-this-is-it-2-dvds",
+      "image": "https://shop.plaionpictures.com/media/80/g0/54/1769698939/DVD%202D.webp?ts=1797439470",
+      "price": "",
+      "release_date": "",
+      "source_id": "plaion_neuheiten",
+      "source_label": "Plaion Pictures – Neuheiten",
+      "source_url": "https://shop.plaionpictures.com/film-neuheiten/"
+    },
+    {
       "title": "Masters of the Universe",
       "url": "https://shop.plaionpictures.com/masters-of-the-universe-collector-s-steelbook-edition-4k-uhd-blu-ray-shop",
       "image": "https://shop.plaionpictures.com/media/d5/99/26/1793188608/Masters%20of%20the%20Universe_Collectors%20Edition%20Schuber_2D.webp?ts=1793188612",
@@ -7365,7 +7375,7 @@
     {
       "title": "PLAION PICTURES",
       "url": "https://shop.plaionpictures.com/film-neuheiten/",
-      "image": "https://shop.plaionpictures.com/media/bc/2f/cf/1789561770/1212764.webp?ts=1797439680",
+      "image": "https://shop.plaionpictures.com/media/c5/f3/78/1789561761/1212765.webp?ts=1797439679",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -7375,7 +7385,7 @@
     {
       "title": "Warner Bros",
       "url": "https://shop.plaionpictures.com/warner-bros/",
-      "image": "https://shop.plaionpictures.com/media/bc/2f/cf/1789561770/1212764.webp?ts=1797439680",
+      "image": "https://shop.plaionpictures.com/media/c5/f3/78/1789561761/1212765.webp?ts=1797439679",
       "price": "",
       "release_date": "",
       "source_id": "plaion_neuheiten",
@@ -8326,16 +8336,6 @@
       "title": "A Sad & Beautiful World",
       "url": "https://shop.plaionpictures.com/a-sad-beautiful-world-blu-ray-dvd",
       "image": "https://shop.plaionpictures.com/media/e6/62/d9/1787210135/1208223.webp?ts=1797439658",
-      "price": "",
-      "release_date": "",
-      "source_id": "plaion_vorbesteller",
-      "source_label": "Plaion Pictures – Vorbesteller",
-      "source_url": "https://shop.plaionpictures.com/film-vorbesteller/"
-    },
-    {
-      "title": "Michael Jackson: This is it",
-      "url": "https://shop.plaionpictures.com/michael-jackson-this-is-it-2-dvds",
-      "image": "https://shop.plaionpictures.com/media/80/g0/54/1769698939/DVD%202D.webp?ts=1797439470",
       "price": "",
       "release_date": "",
       "source_id": "plaion_vorbesteller",
